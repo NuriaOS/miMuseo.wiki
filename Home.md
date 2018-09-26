@@ -4,6 +4,8 @@ Esta aplicación está preparada para trabajar al mismo tiempo en múltiples mus
 Para una descripción más detallada, visite: http://museocarandnuria.es/
 También le puede interesar: http://eii.unex.es/ja2018/actas/JA2018_069.pdf
 http://www.androidcurso.com/index.php/master/proyectos-finales/97-proyectos-finales-2018/proyectos-master-android-2018?limitstart=0
+Más documentación en:
+http://oa.upm.es/51889/1/TFG_NURIA_ORTEGA_SANCHEZ.pdf
 
 Si al bajar el código, no se puede ejecutar por: "Please select Android SDK", entonces es necesario hacer: 
 1) File->Invalidate Caches/Restart...
